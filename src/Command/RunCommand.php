@@ -57,7 +57,7 @@ class RunCommand extends Command
 
         require_once $solutionFile;
 
-        $solution = new Solution(intval($day), $testMode); // @phpstan-ignore-line
+        $solution = new Solution(intval($day), intval($year), $testMode); // @phpstan-ignore-line
 
         if ($firstOnly || (!$firstOnly && !$secondOnly)) { // @phpstan-ignore-line
             try {

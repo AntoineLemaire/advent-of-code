@@ -8,8 +8,8 @@ abstract class Solution
 {
     protected Input $input;
 
-    public function __construct(protected int $day, bool $isTest = false)
+    public function __construct(protected int $day, protected int $year, bool $isTest = false)
     {
-        $this->input = new Input($day, $isTest);
+        $this->input = new Input($day, $year, $isTest);
     }
 }

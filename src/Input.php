@@ -14,10 +14,10 @@ class Input
 
     private string $inputFile;
 
-    public function __construct(int $day, bool $isTest = false)
+    public function __construct(int $day, int $year, bool $isTest = false)
     {
         $inputFilename = $isTest ? self::INPUT_TEST_FILE : self::INPUT_FILE;
-        $this->inputFile = getcwd() . DIRECTORY_SEPARATOR . date('Y') . DIRECTORY_SEPARATOR . 'day-' . $day . DIRECTORY_SEPARATOR . $inputFilename;
+        $this->inputFile = getcwd() . DIRECTORY_SEPARATOR . $year . DIRECTORY_SEPARATOR . 'day-' . $day . DIRECTORY_SEPARATOR . $inputFilename;
     }
 
     /**
